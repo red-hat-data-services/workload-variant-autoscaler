@@ -1,6 +1,6 @@
 ARG APP_BUILD_ROOT=/opt/app-root
 
-FROM registry.redhat.io/ubi9/go-toolset:9.8@sha256:0e3894cea4fc077084245e8aa2befc8a7d91a4f60fbf850f0b5b555cbe62ee26 AS builder
+FROM registry.redhat.io/ubi9/go-toolset:1.27.5-1797856472@sha256:cfb2dba2b18fd85e41ef3ce024700d41ae63b7c20c4d70f60fd68b34320a56cc AS builder
 
 ARG TARGETOS
 ARG TARGETARCH
